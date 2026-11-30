@@ -216,8 +216,9 @@ impl Document {
     /// The text from `from` up to `to` (exclusive), lines joined by `\n`.
     pub fn text_between(&self, from: crate::layout::Pos, to: crate::layout::Pos) -> String {
         let mut out = String::new();
-        for line in from.line..=to.line.min(self.lines.len().saturating_sub(1)) {
-            let chars: Vec<char> = self.lines[line].text.chars().collect();
+        let last = to.line.min(self.lines.len().saturating_sub(1));
+        for (line, l) in self.lines.iter().enumerate().take(last + 1).skip(from.line) {
+            let chars: Vec<char> = l.text.chars().collect();
             let a = if line == from.line { from.offset } else { 0 };
             let b = if line == to.line {
                 to.offset

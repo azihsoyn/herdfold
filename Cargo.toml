@@ -5,7 +5,6 @@ edition = "2024"
 description = "Long text, laid out as facing pages you turn: a book reader across two herdr panes, with bookmarks, notes and an agent to ask"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/azihsoyn/herdfold"
-homepage = "https://github.com/azihsoyn/herdfold"
 readme = "README.md"
 keywords = ["tui", "reader", "epub", "markdown", "herdr"]
 categories = ["command-line-utilities", "text-processing"]

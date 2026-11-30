@@ -1,0 +1,4 @@
+[toolchain]
+# Kept at the latest stable by Dependabot (.github/dependabot.yml).
+channel = "1.100.1"
+components = ["rustfmt", "clippy"]
